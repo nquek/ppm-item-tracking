@@ -9,20 +9,20 @@
     *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
     header{min-height:68px;padding:12px clamp(16px,4vw,48px);background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px}
     .brand{font-size:16px}.brand strong{letter-spacing:.04em}.brand span{color:#dce5f0;margin-left:10px}
-    .operator{display:flex;align-items:center;gap:10px;font-size:13px;color:#dce5f0}.operator select{min-width:220px;padding:10px 12px;border:1px solid #b8c5d4;border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+    .operator{display:flex;align-items:center;gap:10px;font-size:13px;color:#dce5f0}.operator select{min-width:220px;min-height:44px;padding:10px 12px;border:1px solid #b8c5d4;border-radius:8px;background:#fff;color:var(--ink);font:inherit}
     main{width:min(1160px,calc(100% - 32px));margin:28px auto 60px}.hidden{display:none!important}
     .card{background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 8px #15263d0a}
     .scan-card{width:min(760px,100%);margin:64px auto;padding:clamp(22px,4vw,42px)}
     h1{font-size:clamp(24px,3vw,31px);line-height:1.15;margin:0 0 9px}h2{font-size:19px;margin:0 0 12px}h3{font-size:15px;margin:0 0 8px}
-    .lead{color:var(--muted);margin:0 0 24px}.field-label{display:block;font-weight:650;margin-bottom:7px}.row{display:flex;gap:10px;align-items:stretch}.input{min-width:0;flex:1;height:48px;padding:0 14px;border:1px solid #9aa9ba;border-radius:8px;font:inherit;color:var(--ink);background:#fff}.input:focus,select:focus{outline:3px solid #1769c233;border-color:var(--blue)}
-    .mode-switch{display:flex;gap:8px;margin:0 0 18px}.mode{border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:10px 16px;font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer}.mode.active{background:#eaf2ff;color:#114b8c;border-color:var(--blue)}
+    .lead{color:var(--muted);margin:0 0 24px}.field-label{display:block;font-weight:650;margin-bottom:7px}.row{display:flex;gap:10px;align-items:stretch}.input{min-width:0;flex:1;height:48px;padding:0 14px;border:1px solid #9aa9ba;border-radius:8px;font:inherit;color:var(--ink);background:#fff}.input:focus,select:focus{outline:3px solid #1769c233;border-color:var(--blue)}input[aria-invalid="true"],select[aria-invalid="true"]{border-color:var(--red)}
+    .mode-switch{display:flex;gap:8px;margin:0 0 18px}.mode{min-height:44px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:10px 16px;font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer}.mode.active{background:#eaf2ff;color:#114b8c;border-color:var(--blue)}
     button{cursor:pointer;font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button:disabled{cursor:not-allowed;opacity:.55}.primary,.secondary{border-radius:8px;padding:0 18px;min-height:44px;border:1px solid var(--blue)}.primary{background:var(--blue);color:#fff}.primary:hover:not(:disabled){background:var(--blue-dark)}.secondary{background:#fff;color:var(--ink);border-color:var(--line)}.secondary:hover:not(:disabled){background:#f7f9fc}
-    .helper{font-size:12px;color:var(--muted);margin:8px 0 0}.instruction{background:#f3f6fa;border-radius:9px;padding:17px 19px;margin-top:26px}.instruction strong{display:block;margin-bottom:5px}.instruction p{margin:0;color:#334155;font-size:13px}.fine-print{font-size:12px;color:var(--muted);margin:18px 0 0}
+    .helper{font-size:12px;color:var(--muted);margin:8px 0 0}.instruction{background:#f3f6fa;border-radius:9px;padding:17px 19px;margin-top:26px}.instruction strong{display:block;margin-bottom:5px}.instruction ol{margin:0;padding-left:22px;color:#334155;font-size:13px}.instruction li+li{margin-top:4px}.fine-print{font-size:12px;color:var(--muted);margin:18px 0 0}
     .alert{border:1px solid;border-radius:9px;padding:13px 16px;margin:0 0 18px}.alert strong{display:block;margin-bottom:3px}.alert p{margin:0}.alert.success{background:var(--green-bg);border-color:#a7d7b9;color:#155f3d}.alert.error{background:var(--red-bg);border-color:#e9b5b5;color:#832323}.alert.warning{background:var(--amber-bg);border-color:#e9d39f;color:#704700}.alert.info{background:#eef5ff;border-color:#b8d3f3;color:#164b84}
-    .not-found{width:min(720px,100%);margin:64px auto;padding:clamp(22px,4vw,40px)}.not-found .alert{margin-top:20px}.actions{margin-top:20px}
+    .not-found{width:min(720px,100%);margin:64px auto;padding:clamp(22px,4vw,40px)}.not-found .alert{margin-top:20px}.not-found .alert:focus,.steps-head h1:focus{outline:3px solid var(--blue);outline-offset:4px;border-radius:4px}.actions{margin-top:20px}
     .search-strip{padding:12px 16px;display:flex;align-items:center;gap:10px;margin-bottom:18px}.search-strip .small-label{font-size:12px;color:var(--muted);font-weight:650}.search-strip .current-value{font-weight:650;overflow-wrap:anywhere}.search-strip .spacer{flex:1}
     .layout{display:grid;grid-template-columns:minmax(275px,350px) minmax(0,1fr);gap:18px}.sidebar{display:flex;flex-direction:column;gap:14px}.info-card{padding:20px}.eyebrow{font-size:11px;font-weight:750;color:var(--muted);letter-spacing:.07em;text-transform:uppercase}.product-title{font-size:19px;font-weight:700;margin:8px 0 16px}.details{display:grid;grid-template-columns:130px 1fr;gap:10px 12px;font-size:13px}.details dt{color:var(--muted)}.details dd{margin:0;font-weight:600;overflow-wrap:anywhere}.orders{font-weight:500}.routing-meta{display:grid;grid-template-columns:120px 1fr;gap:8px;font-size:13px}.routing-meta span:first-child{color:var(--muted)}
-    .steps-card{padding:20px}.steps-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}.steps-head p{margin:0;color:var(--muted);font-size:12px}.step{border:1px solid var(--line);border-radius:9px;padding:13px 14px;margin-top:9px;background:#fff}.step.current{border:2px solid var(--blue);background:#eaf2ff}.step.finished{background:#f7fbf8}.step-top{display:flex;align-items:flex-start;gap:12px}.sequence{color:var(--muted);font-weight:700;min-width:24px}.operation{flex:1;min-width:0}.operation-name{font-weight:700}.operation-desc{font-size:12px;color:var(--muted)}.step-status{text-align:right;font-size:12px;font-weight:700;color:var(--muted)}.step.current .step-status{color:#114b8c}.step.finished .step-status{color:var(--green)}.flag{font-size:11px;color:var(--amber);font-weight:650;margin-top:5px}.step-actions{display:flex;align-items:center;gap:8px;margin:12px 0 0 36px;flex-wrap:wrap}.step-actions .primary,.step-actions .secondary{min-height:38px}.action-note{font-size:12px;color:var(--muted)}.all-done{padding:18px;color:var(--green);font-weight:700;background:var(--green-bg);border-radius:9px;margin-top:12px}
+    .steps-card{padding:20px}.steps-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}.steps-head h1{font-size:19px;line-height:1.2;margin:0 0 12px}.steps-head p{margin:0;color:var(--muted);font-size:12px}#stepList{list-style:none;padding:0;margin:0}.step{border:1px solid var(--line);border-radius:9px;padding:13px 14px;margin-top:9px;background:#fff}.step:focus{outline:3px solid var(--blue-dark);outline-offset:3px}.step.current{border:2px solid var(--blue);background:#eaf2ff}.step.finished{background:#f7fbf8}.step-top{display:flex;align-items:flex-start;gap:12px}.sequence{color:var(--muted);font-weight:700;min-width:24px}.operation{flex:1;min-width:0}.operation-name{font-weight:700}.operation-desc{font-size:12px;color:var(--muted)}.step-status{text-align:right;font-size:12px;font-weight:700;color:var(--muted)}.step.current .step-status{color:#114b8c}.step.finished .step-status{color:var(--green)}.flag{font-size:11px;color:var(--amber);font-weight:650;margin-top:5px}.step-actions{display:flex;align-items:center;gap:10px;margin:12px 0 0 36px;flex-wrap:wrap}.step-actions .primary,.step-actions .secondary{min-height:44px}.action-note{font-size:12px;color:var(--muted)}.all-done{padding:18px;color:var(--green);font-weight:700;background:var(--green-bg);border-radius:9px;margin-top:12px}
     .database-note{font-size:12px;color:var(--muted);margin:12px 0 0}.loading{color:var(--muted);font-size:13px}
     @media(max-width:760px){header{align-items:flex-start;flex-direction:column}.operator{width:100%}.operator select{flex:1}.layout{grid-template-columns:1fr}.steps-head{display:block}.search-strip{flex-wrap:wrap}.search-strip .spacer{display:none}.step-top{flex-wrap:wrap}.step-status{margin-left:36px;text-align:left}.details{grid-template-columns:115px 1fr}}
     @media(max-width:480px){main{width:calc(100% - 20px);margin-top:16px}.scan-card,.not-found{margin:28px auto;padding:20px}.row{flex-direction:column}.row .primary{min-height:44px}.mode{flex:1;padding:10px 8px}.search-strip .input{width:100%;flex:none}.step-actions{margin-left:0}}
@@ -46,7 +46,7 @@
       <form id="lookupForm">
         <label id="lookupLabel" class="field-label" for="lookupValue">Barcode</label>
         <div class="row">
-          <input id="lookupValue" class="input" autocomplete="off" autofocus placeholder="Scan barcode or type it here">
+          <input id="lookupValue" class="input" type="text" autocomplete="off" autofocus placeholder="Scan barcode or type it here" aria-describedby="lookupHelper" aria-invalid="false">
           <button id="lookupButton" class="primary" type="submit">Look up item</button>
         </div>
         <p id="lookupHelper" class="helper">Barcode searches PRODUCTION_ITEM.Barcode; item ID searches the numeric PRODUCTION_ITEM.ProductionItemID.</p>
@@ -54,19 +54,23 @@
       <div id="lookupValidation" class="helper hidden" role="alert"></div>
       <div class="instruction">
         <strong>How to record work</strong>
-        <p>1. Confirm the employee shown above. 2. Choose barcode or item ID. 3. The app identifies the current routing step; operators do not choose a step.</p>
+        <ol>
+          <li>Confirm the employee shown above.</li>
+          <li>Choose barcode or item ID.</li>
+          <li>The app identifies the current routing step; operators do not choose a step.</li>
+        </ol>
       </div>
       <p class="fine-print">Lookup reads live PPM records. No production activity is created until you start an operation.</p>
     </section>
 
     <section id="notFoundScreen" class="card not-found hidden">
       <h1>Scan or enter a production item</h1>
-      <div id="notFoundAlert" class="alert error" role="alert"></div>
+      <div id="notFoundAlert" class="alert error" role="alert" tabindex="-1"></div>
       <p>Check the barcode or numeric item ID. If the item still cannot be found, ask a supervisor to confirm that it exists in the system.</p>
       <div class="actions"><button id="scanAgainButton" class="primary" type="button">Scan or enter again</button></div>
     </section>
 
-    <section id="itemScreen" class="hidden">
+    <section id="itemScreen" class="hidden" aria-labelledby="itemScreenTitle">
       <div class="card search-strip">
         <span class="small-label">Loaded item</span><span id="loadedIdentifier" class="current-value"></span>
         <span class="spacer"></span><button id="newItemButton" class="secondary" type="button">Scan new item</button>
@@ -94,8 +98,9 @@
           </article>
         </div>
         <article class="card steps-card">
-          <div class="steps-head"><div><h2>Operations for this item</h2><p>Sequence and inspection flags are read from the released routing.</p></div></div>
-          <div id="stepList"></div>
+          <div class="steps-head"><div><h1 id="itemScreenTitle" tabindex="-1">Operations for this item</h1><p>Sequence and inspection flags are read from the released routing.</p></div></div>
+          <div id="operationFeedback" class="alert hidden" role="status" aria-live="polite"></div>
+          <ol id="stepList" aria-label="Routing operations"></ol>
         </article>
       </div>
     </section>
@@ -109,6 +114,8 @@
     const globalAlert = document.getElementById('globalAlert');
     let lookupMode = 'barcode';
     let loadedItem = null;
+    let validationTarget = null;
+    let operationFeedback = null;
 
     function esc(value) {
       return String(value ?? '').replace(/[&<>"']/g, (ch) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -125,12 +132,35 @@
       globalAlert.classList.remove('hidden');
     }
     function hideAlert() { globalAlert.classList.add('hidden'); globalAlert.innerHTML = ''; }
+    function setLookupValidation(message, target = 'lookup') {
+      validationTarget = target;
+      lookupValidation.textContent = message;
+      lookupValidation.classList.remove('hidden');
+      lookupInput.setAttribute('aria-invalid', String(target === 'lookup'));
+      employeeSelect.setAttribute('aria-invalid', String(target === 'operator'));
+      lookupInput.setAttribute('aria-describedby', target === 'lookup' ? 'lookupHelper lookupValidation' : 'lookupHelper');
+      if (target === 'operator') employeeSelect.setAttribute('aria-describedby', 'lookupValidation');
+      else employeeSelect.removeAttribute('aria-describedby');
+    }
+    function clearLookupValidation() {
+      validationTarget = null;
+      lookupValidation.textContent = '';
+      lookupValidation.classList.add('hidden');
+      lookupInput.setAttribute('aria-invalid', 'false');
+      lookupInput.setAttribute('aria-describedby', 'lookupHelper');
+      employeeSelect.setAttribute('aria-invalid', 'false');
+      employeeSelect.removeAttribute('aria-describedby');
+    }
     function screen(name) {
       document.getElementById('scanScreen').classList.toggle('hidden', name !== 'scan');
       document.getElementById('notFoundScreen').classList.toggle('hidden', name !== 'notFound');
       document.getElementById('itemScreen').classList.toggle('hidden', name !== 'item');
       hideAlert();
-      if (name === 'scan') setTimeout(() => lookupInput.focus(), 0);
+      requestAnimationFrame(() => {
+        if (name === 'scan') lookupInput.focus();
+        else if (name === 'notFound') document.getElementById('notFoundAlert').focus();
+        else document.getElementById('itemScreenTitle').focus();
+      });
     }
     function setMode(mode) {
       lookupMode = mode;
@@ -146,7 +176,7 @@
       lookupHelper.textContent = mode === 'barcode'
         ? 'Searches PRODUCTION_ITEM.Barcode. The ERD does not prescribe a barcode format.'
         : 'Searches the numeric primary key PRODUCTION_ITEM.ProductionItemID.';
-      lookupValidation.classList.add('hidden');
+      clearLookupValidation();
       lookupInput.focus();
     }
     document.querySelectorAll('.mode').forEach((button) => button.addEventListener('click', () => setMode(button.dataset.mode)));
@@ -174,6 +204,23 @@
       }
       return value;
     }
+    function stepLabel(stepId) {
+      const step = loadedItem?.steps.find((candidate) => String(candidate.routingstepid) === String(stepId));
+      return step ? `Sequence ${step.sequenceno} · ${step.operationname} · ${step.description}` : 'Production operation';
+    }
+    function renderOperationFeedback(notice) {
+      operationFeedback = notice;
+      const feedback = document.getElementById('operationFeedback');
+      if (!feedback) return;
+      if (!notice) {
+        feedback.className = 'alert hidden';
+        feedback.textContent = '';
+        return;
+      }
+      const label = notice.stepName || stepLabel(notice.stepId);
+      feedback.className = `alert ${notice.kind}`;
+      feedback.innerHTML = `<strong>${esc(notice.title)}</strong><p>${esc(label)}${notice.detail ? ` · ${esc(notice.detail)}` : ''}</p>`;
+    }
     async function performLookup(mode = lookupMode, value = lookupInput.value.trim()) {
       const query = new URLSearchParams({ mode, value });
       try {
@@ -181,6 +228,7 @@
         document.getElementById('lookupButton').disabled = true;
         const data = await api(`/api/items?${query.toString()}`);
         loadedItem = data;
+        renderOperationFeedback(null);
         screen('item');
         renderItem();
       } catch (error) {
@@ -188,8 +236,7 @@
           document.getElementById('notFoundAlert').innerHTML = `<strong>Item not found</strong><p>${esc(error.message)}</p><p>Nothing was recorded.</p>`;
           screen('notFound');
         } else if (mode === lookupMode && document.getElementById('scanScreen').classList.contains('hidden') === false) {
-          lookupValidation.textContent = error.message;
-          lookupValidation.classList.remove('hidden');
+          setLookupValidation(error.message, 'lookup');
         } else {
           showAlert('error', 'Could not load item details.', error.message);
         }
@@ -201,18 +248,22 @@
     document.getElementById('lookupForm').addEventListener('submit', async (event) => {
       event.preventDefault();
       if (!employeeSelect.value) {
-        lookupValidation.textContent = 'Select your name before looking up an item.';
-        lookupValidation.classList.remove('hidden');
+        setLookupValidation('Select your name before looking up an item.', 'operator');
         return;
       }
       let value;
       try { value = lookupValue(); }
-      catch (error) { lookupValidation.textContent = error.message; lookupValidation.classList.remove('hidden'); return; }
-      lookupValidation.classList.add('hidden');
+      catch (error) { setLookupValidation(error.message, 'lookup'); return; }
+      clearLookupValidation();
+      operationFeedback = null;
       await performLookup(lookupMode, value);
     });
     document.getElementById('scanAgainButton').addEventListener('click', () => { screen('scan'); });
-    document.getElementById('newItemButton').addEventListener('click', () => { loadedItem = null; screen('scan'); });
+    document.getElementById('newItemButton').addEventListener('click', () => {
+      loadedItem = null;
+      renderOperationFeedback(null);
+      screen('scan');
+    });
 
     function renderItem(notice = null) {
       if (!loadedItem) return;
@@ -231,8 +282,8 @@
       document.getElementById('currentStepText').textContent = current ? `Sequence ${current.sequenceno}` : 'All steps finished';
       const list = document.getElementById('stepList');
       if (!steps.length) {
-        list.innerHTML = '<div class="alert error"><strong>No routing steps found.</strong><p>Ask a planner to check this production order\'s routing.</p></div>';
-        if (notice) showAlert(notice.kind, notice.title, notice.detail);
+        list.innerHTML = '<li class="alert error"><strong>No routing steps found.</strong><p>Ask a planner to check this production order\'s routing.</p></li>';
+        if (notice) renderOperationFeedback(notice);
         return;
       }
       list.innerHTML = steps.map((step, index) => {
@@ -245,21 +296,22 @@
         const isStartedByCurrent = step.activity && String(step.activity.employeeid) === String(employeeSelect.value);
         const canStart = active && step.state === 'Not started' && Boolean(employeeSelect.value);
         const canFinish = active && step.state === 'In progress' && Boolean(employeeSelect.value) && isStartedByCurrent;
+        const stepAccessibleName = `sequence ${step.sequenceno}, ${step.operationname}, ${step.description}`;
         let controls = '';
         if (active && step.state === 'Not started') {
-          controls = `<div class="step-actions"><button class="primary start-button" data-step="${esc(step.routingstepid)}" ${canStart ? '' : 'disabled'}>Start operation</button><button class="secondary" disabled>Finish operation</button><span class="action-note">Finish is available after start.</span></div>`;
+          controls = `<div class="step-actions"><button class="primary start-button" data-step="${esc(step.routingstepid)}" aria-label="Start operation, ${esc(stepAccessibleName)}" ${canStart ? '' : 'disabled'}>Start operation</button><button class="secondary" aria-label="Finish operation, ${esc(stepAccessibleName)}; available after start" disabled>Finish operation</button><span class="action-note">Finish is available after start.</span></div>`;
         } else if (active && step.state === 'In progress') {
           const operatorNote = isStartedByCurrent ? 'Finish the operation when work is done.' : `Started by ${step.activity.employeename}; select that operator to finish.`;
-          controls = `<div class="step-actions"><button class="secondary" disabled>Started ${esc(formatTime(step.activity.starttime))}</button><button class="primary finish-button" data-activity="${esc(step.activity.activityid)}" ${canFinish ? '' : 'disabled'}>Finish operation</button><span class="action-note">${esc(operatorNote)}</span></div>`;
+          controls = `<div class="step-actions"><button class="secondary" disabled>Started ${esc(formatTime(step.activity.starttime))}</button><button class="primary finish-button" data-activity="${esc(step.activity.activityid)}" aria-label="Finish operation, ${esc(stepAccessibleName)}" ${canFinish ? '' : 'disabled'}>Finish operation</button><span class="action-note">${esc(operatorNote)}</span></div>`;
         }
         const flag = step.requiresinspection ? '<div class="flag">Inspection required</div>' : '';
-        return `<div class="step ${active ? 'current' : ''} ${step.state === 'Finished' ? 'finished' : ''}">
-          <div class="step-top"><div class="sequence">${esc(step.sequenceno)}</div><div class="operation"><div class="operation-name">${esc(step.operationname)} · ${esc(step.description)}</div>${flag}</div><div class="step-status">${esc(statusText)}</div></div>${controls}</div>`;
+        return `<li id="step-${esc(step.routingstepid)}" class="step ${active ? 'current' : ''} ${step.state === 'Finished' ? 'finished' : ''}" tabindex="-1">
+          <div class="step-top"><div class="sequence">${esc(step.sequenceno)}</div><div class="operation"><div class="operation-name">${esc(step.operationname)} · ${esc(step.description)}</div>${flag}</div><div class="step-status">${esc(statusText)}</div></div>${controls}</li>`;
       }).join('');
-      if (!current) list.innerHTML += '<div class="all-done">Every routing step for this unit has a finished activity record.</div>';
+      if (!current) list.innerHTML += '<li class="all-done">Every routing step for this unit has a finished activity record.</li>';
       document.querySelectorAll('.start-button').forEach((button) => button.addEventListener('click', () => start(button.dataset.step)));
       document.querySelectorAll('.finish-button').forEach((button) => button.addEventListener('click', () => finish(button.dataset.activity)));
-      if (notice) showAlert(notice.kind, notice.title, notice.detail);
+      if (notice) renderOperationFeedback(notice);
     }
 
     function formatTime(value) {
@@ -274,30 +326,42 @@
       if (!employeeSelect.value || !loadedItem) return showAlert('error', 'Select an operator first.');
       const button = document.querySelector(`.start-button[data-step="${CSS.escape(String(stepId))}"]`);
       if (button) { button.disabled = true; button.textContent = 'Saving…'; }
+      const operationName = stepLabel(stepId);
+      renderOperationFeedback({ kind: 'info', title: 'Saving operation start…', detail: 'Please wait while the record is saved.', stepId, stepName: operationName });
       try {
         const result = await api('/api/activities/start', {
           method: 'POST', body: JSON.stringify({ productionItemId: loadedItem.productionItem.productionitemid, routingStepId: Number(stepId), employeeId: Number(employeeSelect.value) }),
         });
         const activity = result.activity;
-        await reloadAfterSave({ kind: 'success', title: 'Saved: operation started', detail: `Activity ${activity.activityid} · Attempt ${activity.attemptno} · ${formatDateTime(activity.starttime)} · ${result.employee.employeename}` });
+        await reloadAfterSave({ kind: 'success', title: 'Saved: operation started', stepId, stepName: operationName, detail: `Activity ${activity.activityid} · Attempt ${activity.attemptno} · ${formatDateTime(activity.starttime)} · ${result.employee.employeename}` });
       } catch (error) {
-        showAlert('error', 'Could not start operation. Nothing was saved.', error.message);
+        const errorNotice = { kind: 'error', title: 'Could not start operation. Nothing was saved.', stepId, stepName: operationName, detail: error.message };
+        operationFeedback = null;
         if (loadedItem) renderItem();
+        renderOperationFeedback(errorNotice);
+        focusCurrentStep();
       }
     }
     async function finish(activityId) {
       if (!employeeSelect.value || !loadedItem) return showAlert('error', 'Select an operator first.');
       const button = document.querySelector(`.finish-button[data-activity="${CSS.escape(String(activityId))}"]`);
       if (button) { button.disabled = true; button.textContent = 'Saving…'; }
+      const activityStep = loadedItem.steps.find((step) => String(step.activity?.activityid) === String(activityId));
+      const targetStepId = activityStep?.routingstepid;
+      const operationName = stepLabel(targetStepId);
+      renderOperationFeedback({ kind: 'info', title: 'Saving operation finish…', detail: 'Please wait while the record is saved.', stepId: targetStepId, stepName: operationName });
       try {
         const result = await api('/api/activities/finish', {
           method: 'POST', body: JSON.stringify({ activityId: Number(activityId), employeeId: Number(employeeSelect.value) }),
         });
         const activity = result.activity;
-        await reloadAfterSave({ kind: 'success', title: 'Saved: operation finished', detail: `Activity ${activity.activityid} · Attempt ${activity.attemptno} · ${formatDateTime(activity.endtime)} · ${result.employee.employeename}` });
+        await reloadAfterSave({ kind: 'success', title: 'Saved: operation finished', stepId: targetStepId, stepName: operationName, detail: `Activity ${activity.activityid} · Attempt ${activity.attemptno} · ${formatDateTime(activity.endtime)} · ${result.employee.employeename}` });
       } catch (error) {
-        showAlert('error', 'Could not finish operation. Nothing was saved.', error.message);
+        const errorNotice = { kind: 'error', title: 'Could not finish operation. Nothing was saved.', stepId: targetStepId, stepName: operationName, detail: error.message };
+        operationFeedback = null;
         if (loadedItem) renderItem();
+        renderOperationFeedback(errorNotice);
+        focusCurrentStep();
       }
     }
     async function reloadCurrent(notice) {
@@ -308,13 +372,23 @@
     async function reloadAfterSave(notice) {
       try {
         await reloadCurrent(notice);
+        focusCurrentStep();
       } catch (error) {
-        renderItem();
-        showAlert('success', notice.title, `${notice.detail}. The record was saved, but the screen could not refresh: ${error.message}`);
+        const refreshNotice = { ...notice, detail: `${notice.detail}. The record was saved, but the screen could not refresh: ${error.message}` };
+        renderItem(refreshNotice);
+        focusCurrentStep();
       }
     }
 
-    employeeSelect.addEventListener('change', () => { if (loadedItem) renderItem(); });
+    function focusCurrentStep() {
+      const step = loadedItem && document.getElementById(`step-${loadedItem.currentStepId}`);
+      (step || document.getElementById('itemScreenTitle')).focus();
+    }
+
+    employeeSelect.addEventListener('change', () => {
+      if (validationTarget === 'operator') clearLookupValidation();
+      if (loadedItem) renderItem();
+    });
     loadEmployees();
   </script>
 </body>
